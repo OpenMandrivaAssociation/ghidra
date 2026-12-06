@@ -9,11 +9,11 @@
 
 Name:		ghidra
 Version:	12.2
-Release:	1
+Release:	2
 Summary:	Software reverse engineering framework
 Group:		Development/Tools
 License:	ASL 2.0 and LGPLv2+
-URL:		https://ghidra-sre.org/
+URL:		https://github.com/NationalSecurityAgency/ghidra
 Source0:	https://github.com/NationalSecurityAgency/ghidra/archive/refs/tags/Ghidra_%{version}_build.tar.gz
 # Vendored dependency tree from Ghidra's fetchDependencies, with
 # dependencies/downloads, foreign-arch wheels, and prebuilt Z3 libraries
